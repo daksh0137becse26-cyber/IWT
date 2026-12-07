@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body { font-family: Arial; }
+        .menu { display: flex; justify-content: space-around; flex-wrap: wrap; }
+        .item { width: 180px; margin: 10px; padding: 15px; border: 1px solid black; }
+        @media (max-width: 600px) {
+            .menu { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Campus Cafe Menu</h1>
+    <div class="menu">
+        <div class="item"><h2>Burger</h2><p>Price: Rs. 80</p></div>
+        <div class="item"><h2>Sandwich</h2><p>Price: Rs. 60</p></div>
+        <div class="item"><h2>Pizza</h2><p>Price: Rs. 120</p></div>
+    </div>
+</body>
+</html>
