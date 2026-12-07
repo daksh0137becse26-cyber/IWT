@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="../../assets/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Student Portal</a>
+            <a class="text-white" href="#contact">Contact</a>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h1>Welcome Students</h1>
+        <p>Find your course information below.</p>
+        <div class="row" id="courses">
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Computer Science</h5>
+                        <p>Programming and computers.</p>
+                        <button class="btn btn-primary">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Business</h5>
+                        <p>Business and management.</p>
+                        <button class="btn btn-primary">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Electronics</h5>
+                        <p>Electronic systems.</p>
+                        <button class="btn btn-primary">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 id="contact">Contact Us</h2>
+        <form>
+            <label class="form-label" for="name">Name</label>
+            <input class="form-control mb-2" id="name" type="text">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-control mb-2" id="email" type="email">
+            <button class="btn btn-success" type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
