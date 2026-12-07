@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+    <style>
+        a:hover { color: red; }
+        a:visited { color: purple; }
+        input:focus { background-color: lightyellow; }
+        li:first-child { color: blue; }
+        p::first-letter { font-size: 25px; color: red; }
+        h2::before { content: "* "; color: green; }
+        h2::after { content: " *"; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Pseudo Classes and Elements</h1>
+    <h2>My Hobbies</h2>
+    <ul><li>Cricket</li><li>Coding</li><li>Music</li></ul>
+    <p>Move the mouse over the link to see the hover effect.</p>
+    <a href="https://www.chitkara.edu.in">Chitkara University</a><br><br>
+    Enter Name: <input type="text">
+</body>
+</html>
