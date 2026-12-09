@@ -1,0 +1,2 @@
+/* Keyboard focus should be easy to see */
+a:focus, input:focus, button:focus { outline: 2px solid blue; }
