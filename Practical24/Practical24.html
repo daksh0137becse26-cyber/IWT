@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusConnect</title>
+    <link rel="stylesheet" href="../../assets/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">CampusConnect</a>
+            <a class="text-white" href="#courses">Courses</a>
+            <a class="text-white" href="#contact">Contact</a>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h1>Welcome to CampusConnect</h1>
+        <p>Find course information and college updates here.</p>
+        <img src="../../assets/campus.svg" width="300" alt="College campus">
+        <h2 id="courses">Our Courses</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Computer Science</h5>
+                        <p>Learn programming and technology.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Business</h5>
+                        <p>Learn about business management.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card m-2">
+                    <div class="card-body">
+                        <h5>Electronics</h5>
+                        <p>Learn about electronic systems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 id="contact">Contact Us</h2>
+        <form id="contactForm">
+            <label for="name">Name</label>
+            <input class="form-control mb-2" id="name" required>
+            <label for="email">Email</label>
+            <input class="form-control mb-2" id="email" type="email" required>
+            <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+        <p id="message"></p>
+    </div>
+    <script>
+        document.getElementById('contactForm').onsubmit = function(event) {
+            event.preventDefault();
+            document.getElementById('message').innerHTML = 'Thank you for contacting us.';
+        };
+    </script>
+</body>
+</html>
