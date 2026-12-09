@@ -1,0 +1,5 @@
+body { font-family: Arial; margin: 15px; }
+img, video { max-width: 100%; height: auto; margin: 5px; }
+@media (max-width: 600px) {
+    body { margin: 8px; }
+}
